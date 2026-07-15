@@ -1,0 +1,1137 @@
+/* =====================================================
+   NeuroFlow AI
+   Responsive System
+   Draze Studio
+===================================================== */
+
+
+
+/* =====================================================
+   Large Desktop
+   1440px +
+===================================================== */
+
+
+@media (max-width: 1440px) {
+
+
+    .hero-title {
+
+        font-size: 3.4rem;
+
+    }
+
+
+
+    .container {
+
+        padding-inline: 40px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =====================================================
+   Laptop
+   1200px
+===================================================== */
+
+
+@media (max-width: 1200px) {
+
+
+    .hero-container {
+
+        gap: var(--space-10);
+
+    }
+
+
+
+    .hero-title {
+
+        font-size: 3rem;
+
+    }
+
+
+
+
+    .features-grid {
+
+        grid-template-columns:
+
+        repeat(2,1fr);
+
+    }
+
+
+
+
+    .company-logos {
+
+        grid-template-columns:
+
+        repeat(3,1fr);
+
+    }
+
+
+
+
+    .showcase-container {
+
+        gap: var(--space-10);
+
+    }
+
+
+
+
+    .steps-grid {
+
+        grid-template-columns:
+
+        repeat(3,1fr);
+
+    }
+
+
+
+    .pricing-grid{
+
+        grid-template-columns: 1fr;
+
+        max-width: 500px;
+
+        margin-inline: auto;
+
+    }
+
+
+
+    .testimonial-grid{
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+
+    .stats-grid{
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+
+    .footer-grid{
+
+        grid-template-columns: repeat(2,1fr);
+    }
+
+
+}
+
+
+
+
+/* =====================================================
+   Tablet
+   992px
+===================================================== */
+
+
+@media (max-width: 992px) {
+
+
+
+    .navbar {
+
+
+        height: 80px;
+
+
+    }
+
+
+
+
+
+    /* Hide Desktop Navigation */
+
+
+    .nav-menu,
+    .nav-actions {
+
+
+        display: none;
+
+
+    }
+
+
+
+
+
+    /* Mobile Menu Open */
+
+    .nav-menu.active {
+
+        display: flex;
+
+        position: absolute;
+
+        top: 80px;
+
+        left: 20px;
+
+        right: 20px;
+
+        flex-direction: column;
+
+        gap: var(--space-5);
+
+        padding: var(--space-6);
+
+        background: var(--surface);
+
+        border: 1px solid var(--border-color);
+
+        border-radius: var(--radius-lg);
+
+        box-shadow: var(--shadow-lg);
+
+        z-index: var(--z-dropdown);
+
+    }
+
+
+
+
+
+    /* Mobile Button */
+
+
+    .mobile-menu-btn {
+
+
+        display: block;
+
+        align-items: center;
+
+        justify-content: center;
+
+
+    }
+
+
+
+
+
+    .mobile-menu-btn.active i::before {
+
+        content: "\f00d";
+
+    }
+
+
+
+
+
+    /* Hero */
+
+
+    .hero-container {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+        text-align: center;
+
+
+    }
+
+
+
+    .hero-description {
+
+
+        margin-inline: auto;
+
+
+    }
+
+
+
+
+    .hero-buttons {
+
+
+        justify-content: center;
+
+
+    }
+
+
+
+
+
+    .hero-users {
+
+
+        justify-content: center;
+
+
+    }
+
+
+
+
+
+    .hero-dashboard {
+
+
+        max-width: 600px;
+
+        margin-inline: auto;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* Features */
+
+
+    .features-grid {
+
+
+        grid-template-columns:
+
+        repeat(2,1fr);
+
+
+    }
+
+
+
+
+
+
+
+
+    /* Showcase */
+
+
+    .showcase-container {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+
+    .showcase-content {
+
+
+        text-align: center;
+
+
+    }
+
+
+
+
+
+    .check-list li{
+
+
+        align-items: center;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* Steps */
+
+
+    .steps-grid {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+    /* AI Tools */
+    
+    .tools-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+
+
+
+    /* CTA */
+
+
+    .cta-box {
+
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 40px;
+
+
+    }
+
+
+    .cta-buttons{
+        justify-content: center;
+    }
+
+
+
+
+
+
+
+}
+
+
+
+
+
+/* =====================================================
+   Mobile
+   768px
+===================================================== */
+
+
+@media (max-width: 768px) {
+
+
+
+
+    .container {
+
+
+        padding-inline:
+
+        20px;
+
+
+    }
+
+
+
+
+
+
+    .section-padding {
+
+
+        padding-block:
+
+        var(--space-20);
+
+
+    }
+
+
+
+
+
+
+    /* Typography */
+
+
+    .section-header h2 {
+
+
+        font-size:
+
+        var(--text-3xl);
+
+
+    }
+
+
+
+    .section-header p{
+
+        font-size: .95rem;
+
+    }
+
+
+
+
+
+    .hero-title {
+
+
+        font-size:
+
+        var(--text-4xl);
+
+
+        letter-spacing:
+
+        -1px;
+
+
+    }
+
+
+
+
+
+
+    .hero-description {
+
+
+        font-size:
+
+        var(--text-base);
+
+
+    }
+
+
+
+
+
+
+
+    /* Announcement */
+
+
+    .announcement-content {
+
+
+        flex-wrap:
+
+        wrap;
+
+
+        padding-block:
+
+        10px;
+
+
+    }
+
+
+
+    
+
+    .logo{
+
+        font-size:1rem;
+
+    }
+
+
+
+    .logo-icon{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+
+
+    .hero{
+
+        padding-top:50px;
+
+        padding-bottom:70px;
+
+    }
+
+
+
+    .hero-title{
+
+        font-size:2.5rem;
+
+    }
+
+
+
+    .hero-description{
+
+        font-size:1rem;
+
+    }
+
+
+
+
+
+    /* Hero Buttons */
+
+
+    .hero-buttons {
+
+
+        flex-direction:
+
+        column;
+
+        width: 100%;
+
+
+    }
+
+
+
+
+
+    .hero-buttons .btn {
+
+
+        width:
+
+        100%;
+
+
+    }
+
+
+    
+
+    .avatars img{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+
+
+
+    /* Dashboard */
+
+
+    .dashboard-stats {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+
+
+
+
+    /* Companies */
+
+
+    .company-logos {
+
+
+        grid-template-columns:
+
+        repeat(2,1fr);
+
+
+    }
+
+
+
+
+
+
+
+    /* Features */
+
+
+    .features-grid {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+
+    .feature-card {
+
+
+        padding:
+
+        var(--space-6);
+
+
+    }
+
+
+
+
+
+
+
+    /* Large Dashboard */
+
+
+    .large-dashboard {
+
+
+        flex-direction:
+
+        column;
+
+
+    }
+
+
+
+
+    .dashboard-sidebar {
+
+
+        width:
+
+        100%;
+
+
+        flex-direction:
+
+        row;
+
+
+        justify-content:
+
+        center;
+
+
+    }
+
+    
+
+    .dashboard-main{
+
+        padding:15px;
+
+    }
+
+
+
+    .steps-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    .tool-card{
+
+        padding:25px;
+
+    }
+
+
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+
+
+    /* Pricing */
+
+
+    .pricing-grid {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+    
+    .pricing-card{
+
+        padding:25px;
+
+    }
+
+
+
+    .cta-content h2{
+
+        font-size:2rem;
+
+    }
+
+
+
+    .cta-icon{
+
+        width:100px;
+
+        height:100px;
+
+        font-size:45px;
+
+    }
+
+
+
+
+
+
+    /* Testimonials */
+
+
+    .testimonial-grid {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+
+
+
+
+    /* Footer */
+
+
+    .footer-grid {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+        text-align:
+
+        center;
+
+
+    }
+
+
+
+    
+
+
+    .footer-brand p{
+
+        margin-inline:auto;
+
+    }
+
+
+
+
+
+
+    .social-links {
+
+
+        justify-content:
+
+        center;
+
+
+    }
+
+
+
+
+
+
+
+    .footer-bottom {
+
+
+        flex-direction:
+
+        column;
+
+
+        gap:
+
+        var(--space-4);
+
+
+        text-align:
+
+        center;
+
+
+    }
+
+
+
+    .footer-bottom a{
+
+        margin-inline:8px;
+
+    }
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =====================================================
+   Small Phones
+   480px
+===================================================== */
+
+
+@media (max-width:480px) {
+
+
+
+
+    .logo {
+
+
+        font-size:
+
+        var(--text-lg);
+
+
+    }
+
+
+
+
+
+
+    .logo-icon {
+
+
+        width:
+
+        38px;
+
+
+        height:
+
+        38px;
+
+
+    }
+
+
+
+
+
+
+
+    .hero-title {
+
+
+        font-size:
+
+        2rem;
+
+
+    }
+
+
+
+
+
+
+
+    .hero-badge {
+
+
+        font-size:
+
+        11px;
+
+        padding: 7px 12px;
+
+
+    }
+
+
+
+
+    
+    .btn{
+
+        padding:12px 18px;
+
+    }
+
+
+
+    .dashboard-card{
+
+        padding:15px;
+
+    }
+
+
+
+    .tool-card h3{
+
+        font-size:1.2rem;
+
+    }
+
+
+
+
+
+    .company-logos {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+
+
+
+
+    .dashboard-card {
+
+
+        padding:
+
+        var(--space-4);
+
+
+    }
+
+
+
+
+
+
+
+    .cta-box {
+
+
+        padding:
+
+        var(--space-8);
+
+
+    }
+
+
+
+
+
+
+
+    .cta-icon {
+
+
+        width:
+
+        90px;
+
+
+        height:
+
+        90px;
+
+
+        font-size:
+
+        35px;
+
+
+    }
+
+
+
+
+
+}
+
+
